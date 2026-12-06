@@ -45,6 +45,16 @@ Web dan mobile memakai backend dan database yang sama, jadi data yang dibuat di 
 | Forum Komunitas | Membuat, mengedit, dan menghapus postingan, komentar, like |
 | Searching LLM | Pencarian produk dengan bahasa sehari-hari memakai LLM (OpenRouter API) |
 
+## Tampilan Aplikasi
+
+| Modul | Web | Mobile |
+| --- | --- | --- |
+| **Autentikasi & Pengguna** | <img src="images/web-auth.png" width="560" alt="Autentikasi & Pengguna versi web"> | <i>Segera hadir</i> |
+| **Marketplace Discovery** | <img src="images/web-marketplace.png" width="560" alt="Marketplace Discovery versi web"> | <img src="images/mobile-marketplace.png" width="200" alt="Marketplace Discovery versi mobile"> |
+| **Peta Kebun** | <img src="images/web-map.png" width="560" alt="Peta Kebun versi web"> | <i>Segera hadir</i> |
+| **Forum Komunitas** | <img src="images/web-forum.png" width="560" alt="Forum Komunitas versi web"> | <i>Segera hadir</i> |
+| **Searching LLM** | <img src="images/web-llm.png" width="560" alt="Searching LLM versi web"> | <i>Segera hadir</i> |
+
 ## Peran Pengguna
 
 | Peran | Yang bisa dilakukan |
